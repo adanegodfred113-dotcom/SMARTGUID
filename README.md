@@ -25,7 +25,6 @@
 
 ---
 
-## 🚀 Installation & Setup
 
 **AUTHOR:** 
 ADANE GODFRED AMOFAH
